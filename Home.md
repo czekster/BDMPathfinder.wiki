@@ -5,6 +5,10 @@ This is a tool for analysing BDMP models previously created using RSMB (RiskSpec
 ## New features [01/06/2021]
 - Ability to work with multiple scenarios (by editing the hash variable `%parameters` in the Perl script `bdmp-scenario-builder.pl`) - more information on [https://github.com/czekster/BDMPathfinder](BDMPathfinder@GitHub)
 
+## casestudy2-markings RSMB model
+This is the 'dummy BDMP' model used here to generate the multiple scenarios. Note that the leaves contain the parameters that will be used to compute the path probabilities. Also note that this model is present in the Knowledge Base as described next, and it can be converted to a Figaro 0 representation that BDMPathfinder will use as input.
+![Case Study model](https://github.com/czekster/BDMPathfinder/blob/main/case-study1-RSMB-model.png)
+
 ## Example of multiple scenario analysis
 The figure shows a graph for 32 scenarios that were created for different parameters for the attack leaves present in a [https://github.com/czekster/BDMPathfinder/blob/main/models_/casestudy2-markings.fi](dummy model) (casestudy2-markings.fi - observe the 'markings' inside this file that matches the `%parameters` properties, e.g., the 'ISE_2' leaf is set to a value 123.464 which will be transformed to actual values as set by the variable).
 
